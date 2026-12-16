@@ -33,10 +33,9 @@
 };
 
 &sde_dsi {
-	pinctrl-names = "panel_active", "panel_suspend", "pwm_pin";
+	pinctrl-names = "panel_active", "panel_suspend";
 	pinctrl-0 = <&sde_dsi_active &sde_te_active>;
 	pinctrl-1 = <&sde_dsi_suspend &sde_te_suspend>;
-	pinctrl-2 = <&lcd_backlight_pwm_default>;
 
 	qcom,dsi-default-panel = <&dsi_n19_36_02_0a_fhd_dsc_vid>;
 	qcom,platform-te-gpio = <&tlmm 93 0>;
