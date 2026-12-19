@@ -9,9 +9,8 @@
 		qcom,esd-check-enabled;
 		/* Stock maps 0-2047 linearly to DBV 0-1435 (450 nits), the rest is HBM */
 		qcom,mdss-brightness-max-level = <2047>;
-		qcom,mdss-dsi-bl-inverted-dbv;
-		qcom,mdss-dsi-bl-max-level = <1435>;
-		qcom,mdss-dsi-bl-min-level = <0x08>;
+		qcom,mdss-dsi-bl-max-level = <2047>;
+		qcom,mdss-dsi-bl-min-level = <0x04>;
 		qcom,mdss-dsi-bl-pmic-control-type = "bl_ctrl_dcs";
 		qcom,mdss-dsi-bllp-eof-power-mode;
 		qcom,mdss-dsi-bllp-power-mode;
